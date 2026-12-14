@@ -12,28 +12,6 @@
 | **Release** | V2 |
 | **Date** | December 2026 |
 
----
-
-## Table of Contents
-
-1. [Overview](#1-overview)
-2. [Key Features](#2-key-features)
-3. [Product Variants](#3-product-variants)
-4. [Typical Applications](#4-typical-applications)
-5. [System Architecture](#5-system-architecture)
-6. [Technical Specifications](#6-technical-specifications)
-7. [Getting Started](#7-getting-started)
-8. [Programming and Integration](#8-programming-and-integration)
-9. [Power and Battery Management](#9-power-and-battery-management)
-10. [Installation Guidelines](#10-installation-guidelines)
-11. [Troubleshooting](#11-troubleshooting)
-12. [Safety and Regulatory Information](#12-safety-and-regulatory-information)
-13. [Documentation Package](#13-documentation-package)
-14. [Frequently Asked Questions](#14-frequently-asked-questions)
-15. [Support and Contact](#15-support-and-contact)
-
----
-
 ## 1. Overview
 
 The **EC-M12-BC-C6-C** series is a rugged, IP67-rated, battery-powered cellular data logger designed for unattended monitoring at remote and off-grid sites. Built around an ultra-low-power STM32L072 microcontroller and a SIMCom SIM7070 multi-mode cellular modem, the device wakes on a schedule, reads field sensors, stores data locally and transmits it to a cloud platform over LTE Cat-M1, NB-IoT or 2G.
