@@ -270,31 +270,7 @@ If the issue persists, contact support with the part number, firmware version an
 - Follow local regulations for transport, handling and disposal of lithium batteries.
 - Isolate the battery before servicing the unit.
 
----
-
-## 13. Documentation Package
-
-| Document | A | B | C | D |
-|---|---|---|---|---|
-| Datasheet | Yes | Yes | Yes | Yes |
-| Quick Start Guide | Yes | Yes | Yes | Yes |
-| User Guide | Yes | Yes | Yes | Yes |
-| User Guide V2 | Yes | Yes | n/a | n/a |
-
-**Application notes and tutorials**
-
-- Smart reservoir level monitoring system
-- Low-power applications: sleep mode
-- 4-20 mA sensor low-power application
-- Data logger with SD card and timestamps (low-power guide)
-- RS-485 Modbus data over MQTT (Model B)
-- Secure data to Azure IoT Hub with X.509 certificates
-
-All documents are available from the NORVI documentation portal.
-
----
-
-## 14. Frequently Asked Questions
+## 13. Frequently Asked Questions
 
 **How long will the battery last?**
 Up to 5-7 years in typical use. Actual life depends on reporting interval, signal strength, sensor warm-up time and temperature.
@@ -316,7 +292,7 @@ No. The cells are non-rechargeable lithium thionyl chloride.
 
 ---
 
-## 15. Support and Contact
+## 14. Support and Contact
 
 For technical support, variant selection or integration assistance:
 
