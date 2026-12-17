@@ -157,6 +157,9 @@ Each cycle the sketch:
 
 Type a command in the Serial Monitor and press Enter.
 
+> [!IMPORTANT]
+> **Low power mode:** ...
+
 | Command | Action |
 | ------- | ------ |
 | `LP` (not case sensitive) | Enters low power mode |
