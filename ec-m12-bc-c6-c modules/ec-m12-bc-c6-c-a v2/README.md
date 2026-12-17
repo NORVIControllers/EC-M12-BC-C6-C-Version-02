@@ -8,8 +8,9 @@ This example is a hardware test sketch for the **NORVI EC-M12-BC-C6-C-A**, an IP
 
 | Feature | Description |
 | ------- | ----------- |
+| Booster / sensor supply | Booster, SD card and 3.3 V AUX power enabled on PA4 |
+| ADS1115 initialization | 16-bit ADC at address `0x49` for the analog inputs |
 | I2C bus scan | Scans the I2C bus (Wire2) and lists detected devices |
-| ADS1115 ADC | 16-bit ADC at address `0x49` for the analog inputs |
 | 4–20 mA inputs | Two current input channels (ADS1115 channels 0 and 1) |
 | Battery monitoring | Battery voltage measured through a voltage divider (ADS1115 channel 2) |
 | microSD card | SPI card initialization, card type and FAT16/FAT32 partition check |
